@@ -1,1 +1,0 @@
-Yan taraftaki menüden istediğiniz sayfalara geçiş yapabilirsiniz.
