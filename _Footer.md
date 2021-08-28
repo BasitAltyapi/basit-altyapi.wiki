@@ -1,7 +1,7 @@
 
 ***
 
-Ek destek için [topluluk sunucuma](http://armagan.rest/discord) katılabilirsiniz.
+Ek destek için [topluluk sunucuma](https://discord.gg/CFbGS6kXfD) katılabilirsiniz.
 
 
 ***
